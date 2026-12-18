@@ -1,0 +1,123 @@
+question_id,question,expected_source,rank,source,page,similarity,content,relevant
+1,How does MLflow Tracking work?,mlops.pdf,1,mlops.pdf,2,0.7702,"Runs
+MLflow Tracking is organized around the concept of runs, which are executions of some piece of data
+science code, for example, a single python train.py  execution. Each run records metadata (various
+information about your run such as metrics, parameters, start and end times) and artifacts (output files
+from the run such as model weights, images, etc).
+Models
+Models represent the trained machine learning artifacts that are produced during your runs. Logged
+Models contain their own metadata and artifacts similar to runs.
+Experiments
+An experiment groups together runs and models for a specific task. You can create an experiment using the
+CLI, API, or UI. The MLflow API and UI also let you create and search for experiments. See Organizing Runs",1
+1,How does MLflow Tracking work?,mlops.pdf,2,mlops.pdf,8,0.7197,"artifact store. Tracking server also offers flexibility to configure what data to serve, govern access control,
+versioning, and etc. Read MLflow Tracking Server documentation for more details.
+Common Setups
+By configuring these components properly, you can create an MLflow Tracking environment suitable for
+your team's development workflow. The following diagram and table show a few common setups for the
+MLflow Tracking environment.",1
+1,How does MLflow Tracking work?,mlops.pdf,3,mlops.pdf,7,0.7016,"you through how to set up the MLflow Tracking environment for your particular use case. From a bird's-eye
+view, the MLflow Tracking environment consists of the following components.
+Components
+MLflow Tracking APIs
+You can call MLflow Tracking APIs in your ML code to log runs and communicate with the MLflow Tracking
+Server if necessary.
+Backend Store
+mlflow server --port 5000
+bash",1
+1,How does MLflow Tracking work?,mlops.pdf,4,mlops.pdf,1,0.6869,"Build MLflow Tracking
+MLflow Tracking
+The MLflow Tracking is an API and UI for logging parameters, code versions, metrics, and output files when
+running your machine learning code and for later visualizing the results. MLflow Tracking provides Python ,
+REST , R, and Java APIs.
+A screenshot of the MLflow Tracking UI, showing a plot of validation loss metrics during model training.
+Quickstart
+If you haven't used MLflow Tracking before, we strongly recommend going through the following
+quickstart tutorial.
+Concepts
+MLflow Tracking Quickstart
+A great place to start to learn the
+fundamentals of MLflow Tracking! Learn in
+5 minutes how to log, register, and load a
+model for inference.",1
+2,What is backpropagation in PyTorch?,deep_learning_autograd.pdf,1,deep_learning_autograd.pdf,6,0.609,"
+Out:
+Notice that when we call backward  for the second time with the same argument, the
+value of the gradient is different. This happens because when doing backward
+propagation, PyTorch accumulates the gradients, i.e. the value of computed gradients is
+added to the grad  property of all leaf nodes of computational graph. If you want to
+compute the proper gradients, you need to zero out the grad  property before. In real-life
+training an optimizer helps us to do this.
+Previously we were calling backward()  function without parameters. This is
+essentially equivalent to calling backward(torch.tensor(1.0)) , which is a useful
+way to compute the gradients in case of a scalar-valued function, such as loss
+during neural network training.
+Previous
+Build the Neural Network
+Next
+Optimizing Model",1
+2,What is backpropagation in PyTorch?,deep_learning_autograd.pdf,2,generative_ai.pdf,20,0.5937,"A RAG-token model implementation. It performs RAG-token specific marginalization in the
+forward pass.
+This model inherits from PreTrainedModel. Check the superclass documentation for the
+generic methods the library implements for all its model (such as downloading or saving,
+resizing the input embeddings, pruning heads etc.)
+This model is also a PyTorch torch.nn.Module subclass. Use it as a regular PyTorch Module
+and refer to the PyTorch documentation for all matter related to general usage and behavior.
+forward <>
+( input_ids , attention_mask
+, encoder_outputs
+, decoder_input_ids ,
+decoder_attention_mask , cache
+, context_input_ids
+, context_attention_mask
+, doc_scores
+, use_cache , output_attentions ,
+output_hidden_states , output_retrieved ,
+do_marginalize , reduce_loss , labels",0
+2,What is backpropagation in PyTorch?,deep_learning_autograd.pdf,3,deep_learning_autograd.pdf,5,0.5728,"In many cases, we have a scalar loss function, and we need to compute the gradient with
+respect to some parameters. However, there are cases when the output function is an
+arbitrary tensor. In this case, PyTorch allows you to compute so-called Jacobian product,
+and not the actual gradient.
+For a vector function , where  and , a
+gradient of  with respect to  is given by Jacobian matrix:
+Instead of computing the Jacobian matrix itself, PyTorch allows you to compute Jacobian
+Product  for a given input vector . This is achieved by calling
+backward  with  as an argument. The size of  should be the same as the size of the
+original tensor, with respect to which we want to compute the product:
+ =y f( )x =x ⟨x  , … ,x  ⟩1 n  =y ⟨y  , … ,y  ⟩1 m
+y x
+J =
+     
+ 
+∂x  
+1
+∂y
+ 
+1
+⋮
+ 
+∂x
+ 
+1
+∂y  
+m
+⋯
+⋱
+⋯",1
+2,What is backpropagation in PyTorch?,deep_learning_autograd.pdf,4,generative_ai.pdf,14,0.5642,"A RAG-sequence model implementation. It performs RAG-sequence specific marginalization
+in the forward pass.
+This model inherits from PreTrainedModel. Check the superclass documentation for the
+generic methods the library implements for all its model (such as downloading or saving,
+resizing the input embeddings, pruning heads etc.)
+This model is also a PyTorch torch.nn.Module subclass. Use it as a regular PyTorch Module
+and refer to the PyTorch documentation for all matter related to general usage and behavior.
+forward <>
+( input_ids , attention_mask
+, encoder_outputs
+, decoder_input_ids ,
+decoder_attention_mask , cache
+, context_input_ids
+, context_attention_mask
+, doc_scores
+, use_cache , output_attentions ,
+output_hidden_states , output_retrieved ,",0

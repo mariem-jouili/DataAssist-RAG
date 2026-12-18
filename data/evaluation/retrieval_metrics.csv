@@ -1,0 +1,3 @@
+Question,Precision@4,Hit Rate@4,Reciprocal Rank@4,Average Similarity
+How does MLflow Tracking work?,1.0,1,1.0,0.7196
+What is backpropagation in PyTorch?,0.5,1,1.0,0.584925
