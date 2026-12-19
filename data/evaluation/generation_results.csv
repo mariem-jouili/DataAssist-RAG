@@ -1,0 +1,12 @@
+question_id,question,expected_source,answer,answer_relevance,faithfulness,answer_correctness,citation_accuracy,answer_completeness,average_score
+1,How does MLflow Tracking work?,mlops.pdf,"Based on the provided context, MLflow Tracking works as an API and UI used for logging parameters, code versions, metrics, and output files when running machine learning code, allowing you to later visualize the results (Source: mlops.pdf, Page: 1). 
+
+It is organized around the following core concepts and components:
+* **Runs:** Executions of data science code (e.g., a single `python train.py` execution) that record metadata (such as metrics, parameters, and start/end times) and artifacts (such as model weights and images) (Source: mlops.pdf, Page: 2).
+* **Models:** Trained machine learning artifacts produced during runs, which contain their own metadata and artifacts (Source: mlops.pdf, Page: 2).
+* **Experiments:** Groups of runs and models created for a specific task, which can be created and searched using the CLI, API, or UI (Source: mlops.pdf, Page: 2).
+* **MLflow Tracking APIs:** APIs called within ML code to log runs and communicate with the MLflow Tracking Server if necessary (Source: mlops.pdf, Page: 7).
+* **Tracking Server & Backend Store:** Components that can be configured to serve data, govern access control, versioning, and more (Source: mlops.pdf, Page: 8).",1,0.5,0.5,0.5,1.0,0.7
+2,What is backpropagation in PyTorch?,deep_learning_autograd.pdf,"Based on the provided context, when doing backpropagation in PyTorch, the computed gradients are accumulated, meaning the newly computed gradient values are added to the `grad` property of all leaf nodes of the computational graph. Because PyTorch accumulates gradients, calling `backward()` a second time with the same argument will result in a different gradient value unless you zero out the `grad` property beforehand (which an optimizer typically helps with during real-life training). 
+
+Source: `deep_learning_autograd.pdf`, Page: 6",1,1.0,1.0,1.0,0.5,0.9

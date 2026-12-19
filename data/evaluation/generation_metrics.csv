@@ -1,0 +1,6 @@
+metric,score
+answer_relevance,1.0
+faithfulness,0.75
+answer_correctness,0.75
+citation_accuracy,0.75
+answer_completeness,0.75
