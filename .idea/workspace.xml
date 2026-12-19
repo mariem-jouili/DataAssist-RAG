@@ -4,9 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fd9c16a1-6aed-40ce-83f0-c72673fc4394" name="Changes" comment="feat :Add Generation Evaluation">
+    <list default="true" id="fd9c16a1-6aed-40ce-83f0-c72673fc4394" name="Changes" comment="feat :Add Gestion erreurs">
+      <change afterPath="$PROJECT_DIR$/ .streamlit/config.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/rag_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui_components.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/notebooks/naive_rag.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/notebooks/naive_rag.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,6 +25,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Jupyter Notebook" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -137,7 +143,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797669002393</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="feat :Add Gestion erreurs">
+      <option name="closed" value="true" />
+      <created>1797669689722</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1797669689722</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -148,7 +162,8 @@
     <MESSAGE value="feat :Evaluer Rag + add gemini" />
     <MESSAGE value="feat :Add pipline Rag" />
     <MESSAGE value="feat :Add Generation Evaluation" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat :Add Generation Evaluation" />
+    <MESSAGE value="feat :Add Gestion erreurs" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat :Add Gestion erreurs" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
