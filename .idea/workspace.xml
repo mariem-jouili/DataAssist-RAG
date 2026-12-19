@@ -4,14 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fd9c16a1-6aed-40ce-83f0-c72673fc4394" name="Changes" comment="feat : Interface terminé">
+    <list default="true" id="fd9c16a1-6aed-40ce-83f0-c72673fc4394" name="Changes" comment="feat :Améliorer UI">
+      <change afterPath="$PROJECT_DIR$/tests/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_evaluation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_knowledge_base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_rag_service.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.streamlit/config.toml" beforeDir="false" afterPath="$PROJECT_DIR$/.streamlit/config.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/assets/style.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/views/assistant.py" beforeDir="false" afterPath="$PROJECT_DIR$/views/assistant.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/views/evaluation.py" beforeDir="false" afterPath="$PROJECT_DIR$/views/evaluation.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/views/knowledge_base.py" beforeDir="false" afterPath="$PROJECT_DIR$/views/knowledge_base.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -167,7 +167,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797673730115</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="feat :Améliorer UI">
+      <option name="closed" value="true" />
+      <created>1797675645292</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1797675645292</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -181,7 +189,8 @@
     <MESSAGE value="feat :Add Gestion erreurs" />
     <MESSAGE value="feat :Config Interface" />
     <MESSAGE value="feat : Interface terminé" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat : Interface terminé" />
+    <MESSAGE value="feat :Améliorer UI" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat :Améliorer UI" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
