@@ -80,7 +80,7 @@ def render_document_library(df):
     st.dataframe(
         filtered_df,
         hide_index=True,
-        use_container_width=True
+        width="stretch"
     )
 
     st.caption(
@@ -104,7 +104,7 @@ def render_chunk_distribution(df):
         y="Document",
         orientation="h",
         text="Chunks",
-        color_discrete_sequence=["#3155A6"]
+        color_discrete_sequence=["#6BA3F5"]
     )
 
     fig.update_traces(
@@ -128,7 +128,7 @@ def render_chunk_distribution(df):
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 def render_document_download(df):
 
@@ -153,7 +153,7 @@ def render_document_download(df):
                 data=pdf_path.read_bytes(),
                 file_name=selected_document,
                 mime="application/pdf",
-                use_container_width=True
+                width="stretch"
             )
 def render_index_configuration():
 
@@ -212,13 +212,12 @@ def render_knowledge_base(rag_service):
 
     st.divider()
 
-    # Chunk distribution
-    render_chunk_distribution(df)
-
-    st.divider()
-
-    # Document download
-    render_document_download(df)
+    # Explore the index and access the original documents side by side.
+    chart_column, access_column = st.columns([2, 1])
+    with chart_column:
+        render_chunk_distribution(df)
+    with access_column:
+        render_document_download(df)
 
     st.divider()
 

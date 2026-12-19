@@ -99,7 +99,7 @@ def render_retrieval_evaluation(data):
         x="Metric",
         y="Score",
         text="Score",
-        color_discrete_sequence=["#3155A6"]
+        color_discrete_sequence=["#6BA3F5"]
     )
 
     fig.update_traces(
@@ -124,7 +124,7 @@ def render_retrieval_evaluation(data):
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     st.metric(
@@ -137,7 +137,7 @@ def render_retrieval_evaluation(data):
         st.dataframe(
             df,
             hide_index=True,
-            use_container_width=True
+            width="stretch"
         )
 def render_generation_evaluation(data):
 
@@ -160,7 +160,7 @@ def render_generation_evaluation(data):
         y="Metric",
         orientation="h",
         text="score",
-        color_discrete_sequence=["#3155A6"]
+        color_discrete_sequence=["#6BA3F5"]
     )
 
     fig.update_traces(
@@ -188,7 +188,7 @@ def render_generation_evaluation(data):
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     with st.expander("View detailed generation metrics"):
@@ -196,66 +196,7 @@ def render_generation_evaluation(data):
         st.dataframe(
             df[["Metric", "score"]],
             hide_index=True,
-            use_container_width=True
-        )
-def render_generation_evaluation(data):
-
-    render_section(
-        "Generation Quality",
-        "Evaluation of generated answer quality."
-    )
-
-    df = data["generation_metrics"].copy()
-
-    df["Metric"] = (
-        df["metric"]
-        .str.replace("_", " ", regex=False)
-        .str.title()
-    )
-
-    fig = px.bar(
-        df,
-        x="score",
-        y="Metric",
-        orientation="h",
-        text="score",
-        color_discrete_sequence=["#3155A6"]
-    )
-
-    fig.update_traces(
-        texttemplate="%{text:.0%}",
-        textposition="outside",
-        cliponaxis=False
-    )
-
-    fig.update_layout(
-        height=350,
-        xaxis=dict(
-            range=[0, 1.15],
-            tickformat=".0%"
-        ),
-        yaxis=dict(
-            autorange="reversed"
-        ),
-        xaxis_title="Score",
-        yaxis_title=None,
-        showlegend=False,
-        paper_bgcolor="rgba(0,0,0,0)",
-        plot_bgcolor="rgba(0,0,0,0)",
-        margin=dict(l=10, r=40, t=10, b=10)
-    )
-
-    st.plotly_chart(
-        fig,
-        use_container_width=True
-    )
-
-    with st.expander("View detailed generation metrics"):
-
-        st.dataframe(
-            df[["Metric", "score"]],
-            hide_index=True,
-            use_container_width=True
+            width="stretch"
         )
 def render_evaluation_statistics(data):
 
@@ -329,8 +270,8 @@ def render_relevance_distribution(data):
         hole=0.65,
         color="Relevance",
         color_discrete_map={
-            "Relevant": "#3155A6",
-            "Non-relevant": "#CBD5E1"
+            "Relevant": "#6BA3F5",
+            "Non-relevant": "#61748F"
         }
     )
 
@@ -359,7 +300,7 @@ def render_relevance_distribution(data):
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 def render_detailed_results(data):
 
@@ -380,7 +321,7 @@ def render_detailed_results(data):
         st.dataframe(
             df,
             hide_index=True,
-            use_container_width=True
+            width="stretch"
         )
 
         st.download_button(
@@ -397,7 +338,7 @@ def render_detailed_results(data):
         st.dataframe(
             df,
             hide_index=True,
-            use_container_width=True
+            width="stretch"
         )
 
         st.download_button(
@@ -425,6 +366,8 @@ def render_evaluation():
 
         st.error(str(e))
         return
+
+    st.caption("A snapshot of the current evaluation dataset and its results.")
 
     # Global performance
     render_performance_overview(data)
@@ -465,7 +408,7 @@ def render_evaluation():
     # Evaluation limitations
     st.info(
         "This evaluation is preliminary and based on "
-        "two manually evaluated technical questions. "
+        f"{data['retrieval_results']['question_id'].nunique()} manually evaluated technical questions. "
         "The results are not representative of all "
         "possible queries."
     )

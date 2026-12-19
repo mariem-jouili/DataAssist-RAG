@@ -37,9 +37,9 @@ def render_welcome():
         """
         <div class="welcome-section">
             <div class="welcome-label">
-                INTELLIGENT KNOWLEDGE ASSISTANT
+                YOUR KNOWLEDGE WORKSPACE
             </div>
-            <h1>Your technical knowledge, simplified.</h1>
+            <h1>Ask better questions.<br>Get grounded answers.</h1>
             <p>
                 Explore Data Science, Machine Learning,
                 Deep Learning, MLOps and Generative AI
@@ -50,7 +50,8 @@ def render_welcome():
         unsafe_allow_html=True
     )
 
-    st.markdown("#### Explore suggested questions")
+    st.markdown("#### Start with a question")
+    st.caption("Choose a prompt below or write your own in the message box.")
 
     columns = st.columns(2)
 
@@ -69,7 +70,7 @@ def render_welcome():
                 if st.button(
                     question,
                     key=f"suggestion_{index}",
-                    use_container_width=True
+                    width="stretch"
                 ):
                     selected_question = question
 

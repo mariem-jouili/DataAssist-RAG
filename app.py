@@ -61,7 +61,7 @@ def render_sidebar(rag_service):
         st.button(
             "＋ New chat",
             type="primary",
-            use_container_width=True,
+            width="stretch",
             on_click=start_new_chat
         )
 

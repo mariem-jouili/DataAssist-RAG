@@ -164,7 +164,7 @@ p {
 
 .welcome-label {
     display: inline-block;
-    background-color: #EAF0FC;
+    background-color: #213e67;
     color: var(--primary);
     padding: 8px 16px;
     border-radius: 30px;
@@ -205,19 +205,19 @@ p {
 .stButton > button:hover,
 .stDownloadButton > button:hover {
     border-color: var(--primary);
-    color: var(--primary);
-    background-color: #F0F4FC;
+    color: #bcd6ff;
+    background-color: #203552;
 }
 
 .stButton > button[kind="primary"] {
     background-color: var(--primary);
-    color: white;
+    color: #ffffff;
     border: none;
 }
 
 .stButton > button[kind="primary"]:hover {
     background-color: var(--primary-dark);
-    color: white;
+    color: #ffffff;
 }
 /* =========================================
    CHAT INTERFACE
@@ -341,4 +341,52 @@ hr {
     .metric-value {
         font-size: 28px;
     }
+}
+/* Refined workspace surfaces */
+:root {
+    --primary: #2860b8;
+    --primary-dark: #285bb2;
+    --navy: #f1f5ff;
+    --background: #0b1220;
+    --surface: #111e33;
+    --text: #e3ebf7;
+    --muted: #a7b9d2;
+    --border: #2b3e59;
+}
+.stApp { background: var(--background); }
+.block-container { max-width: 1320px; padding-top: 2rem; }
+.page-header { padding: 10px 0 22px; margin-bottom: 24px; }
+.page-header h1 { font-size: 32px; letter-spacing: -.04em; }
+.page-header p { font-size: 15px; }
+.sidebar-brand { padding: 12px 0 22px; }
+.sidebar-brand h2 { font-size: 22px; letter-spacing: -.04em; }
+.metric-card {
+    background: #14243b;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    min-height: 132px;
+    padding: 20px 22px;
+    box-shadow: 0 4px 18px rgba(31, 49, 86, .035);
+}
+.metric-label { text-transform: uppercase; letter-spacing: .055em; font-size: 11px; }
+.metric-value { font-size: 32px; margin: 10px 0 4px; }
+.welcome-section {
+    max-width: none;
+    text-align: left;
+    margin: 0 0 30px;
+    padding: 48px clamp(24px, 5vw, 64px);
+    border: 1px solid #304865;
+    border-radius: 22px;
+    background: linear-gradient(120deg, #172d4c 0%, #13243d 62%, #102039 100%);
+}
+.welcome-section h1 { max-width: 760px; font-size: clamp(30px, 4vw, 48px); letter-spacing: -.045em; }
+.welcome-section p { margin: 0; max-width: 620px; }
+.welcome-label { background: #213e67; color: #bcd6ff; padding: 7px 12px; letter-spacing: .09em; }
+[data-testid="stChatMessage"] { background: #14243b; box-shadow: 0 4px 18px rgba(31,49,86,.035); }
+[data-testid="stPlotlyChart"] { background: #14243b; border-radius: 16px; }
+[data-testid="stExpander"] { background: #14243b; }
+.app-footer { text-align: left; padding: 20px 0; }
+@media (max-width: 768px) {
+    .welcome-section { padding: 30px 22px; }
+    .welcome-section h1 { font-size: 30px; }
 }
